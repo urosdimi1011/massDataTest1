@@ -1,0 +1,15 @@
+C:\Users\Lenovo\Desktop\posao_zadaci\MassData\Juicer\Juicer\bin\Debug\net6.0\Juicer.exe
+C:\Users\Lenovo\Desktop\posao_zadaci\MassData\Juicer\Juicer\bin\Debug\net6.0\Juicer.deps.json
+C:\Users\Lenovo\Desktop\posao_zadaci\MassData\Juicer\Juicer\bin\Debug\net6.0\Juicer.runtimeconfig.json
+C:\Users\Lenovo\Desktop\posao_zadaci\MassData\Juicer\Juicer\bin\Debug\net6.0\Juicer.dll
+C:\Users\Lenovo\Desktop\posao_zadaci\MassData\Juicer\Juicer\bin\Debug\net6.0\Juicer.pdb
+C:\Users\Lenovo\Desktop\posao_zadaci\MassData\Juicer\Juicer\obj\Debug\net6.0\Juicer.csproj.AssemblyReference.cache
+C:\Users\Lenovo\Desktop\posao_zadaci\MassData\Juicer\Juicer\obj\Debug\net6.0\Juicer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\Desktop\posao_zadaci\MassData\Juicer\Juicer\obj\Debug\net6.0\Juicer.AssemblyInfoInputs.cache
+C:\Users\Lenovo\Desktop\posao_zadaci\MassData\Juicer\Juicer\obj\Debug\net6.0\Juicer.AssemblyInfo.cs
+C:\Users\Lenovo\Desktop\posao_zadaci\MassData\Juicer\Juicer\obj\Debug\net6.0\Juicer.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\Desktop\posao_zadaci\MassData\Juicer\Juicer\obj\Debug\net6.0\Juicer.dll
+C:\Users\Lenovo\Desktop\posao_zadaci\MassData\Juicer\Juicer\obj\Debug\net6.0\refint\Juicer.dll
+C:\Users\Lenovo\Desktop\posao_zadaci\MassData\Juicer\Juicer\obj\Debug\net6.0\Juicer.pdb
+C:\Users\Lenovo\Desktop\posao_zadaci\MassData\Juicer\Juicer\obj\Debug\net6.0\Juicer.genruntimeconfig.cache
+C:\Users\Lenovo\Desktop\posao_zadaci\MassData\Juicer\Juicer\obj\Debug\net6.0\ref\Juicer.dll
